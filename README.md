@@ -22,10 +22,9 @@ The project uses Python, pandas, NumPy, Matplotlib, and Plotly for data cleaning
 - Jupyter Notebook
 - HTML notebook export
 - Cleaned analysis dataset (CSV)
-- Supporting visualization files
 
 ## Data Source
 City of Austin Open Data: Austin Animal Center Outcomes.
 
 ## Author
-MATH 014 – Introduction to Data Science
+Kayla Hicks
